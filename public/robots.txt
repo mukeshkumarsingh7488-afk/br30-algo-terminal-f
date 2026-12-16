@@ -1,4 +1,33 @@
+
 User-agent: *
-Allow: /
+Disallow: /
+
+Disallow: /About
+Disallow: /Backtest
+Disallow: /BrokerConnect
+Disallow: /BrokerIntegrations
+Disallow: /Changelog
+Disallow: /Dashboard
+Disallow: /Disclaimer
+Disallow: /Documentation
+Disallow: /ForgotPassword
+Disallow: /Home
+Disallow: /Insights
+Disallow: /LiveAlgo
+Disallow: /Login
+Disallow: /Orders
+Disallow: /PaperTrading
+Disallow: /PlansPricing
+Disallow: /PrivacyPolicy
+Disallow: /RefundPolicy
+Disallow: /Register
+Disallow: /Reports
+Disallow: /ResetPassword
+Disallow: /RiskSettings
+Disallow: /Roadmap
+Disallow: /Settings
+Disallow: /StrategyBuilder
+Disallow: /TermsConditions
+Disallow: /WhatsNew
 
 Sitemap: https://br30-algo-terminal-f.vercel.app/sitemap.xml
